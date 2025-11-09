@@ -1,0 +1,54 @@
+.inventory-container {
+  padding: 20px;
+}
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.alert-card {
+  margin-bottom: 20px;
+  background-color: #fff3cd;
+  border-left: 4px solid #ffc107;
+}
+
+.alert-card h3 {
+  margin-top: 0;
+  color: #856404;
+}
+
+.low-stock-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.low-stock {
+  color: #f44336;
+  font-weight: 500;
+}
+
+.search-field {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.products-table {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .header-section {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+

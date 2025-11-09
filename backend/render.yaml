@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: bookkeeping-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
+      - key: GOOGLE_REFRESH_TOKEN
+        sync: false
+      - key: ACCOUNTS_SHEET_ID
+        sync: false
+      - key: INVENTORY_SHEET_ID
+        sync: false
+      - key: INVOICES_SHEET_ID
+        sync: false
+
